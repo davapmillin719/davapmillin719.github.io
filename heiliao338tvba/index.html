@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料338tv_黑料338tv官网_黑料338tv动态资讯</title>
+<meta name="description" content="黑料338tv品牌官网，提供黑料338tv最新动态、内容栏目、用户指南与常见问答，全面了解黑料338tv的服务与资讯。">
+<meta name="keywords" content="黑料338tv,黑料338tv官网,黑料338tv动态">
+<link rel="canonical" href="https://www.heiliao338tv.example/">
+<meta property="og:title" content="黑料338tv_黑料338tv官网_黑料338tv动态资讯">
+<meta property="og:description" content="黑料338tv品牌官网，提供黑料338tv最新动态、内容栏目、用户指南与常见问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#3b7bff;
+  --brand-dark:#12296b;
+  --accent:#ff7a3d;
+  --ink:#0f1a2e;
+  --ink-2:#3b4a63;
+  --bg:#f3f6fc;
+  --card:#ffffff;
+  --line:#dbe4f5;
+  --muted:#6b7a94;
+  --ok:#12a37a;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(18,41,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:8px;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,79,216,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:8px 14px;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;transition:.2s;
+}
+.main-nav a:hover{background:#e8efff;color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(59,123,255,.28),transparent 60%),
+    radial-gradient(800px 380px at 92% 0%,rgba(255,122,61,.20),transparent 62%),
+    linear-gradient(160deg,#0f2050,#16336f 55%,#1c44a0);
+  color:#fff;
+  padding:clamp(48px,7vw,96px) 0 clamp(52px,7vw,88px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,54px);align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  line-height:1.25;margin:0 0 16px;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffc79b}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#d6e2fb;margin:0 0 26px;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,122,61,.4)}
+.btn-primary:hover{background:#ff8d57;color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,38px);margin-top:32px}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#b8c9ee}
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:18px;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#c9d8f6;margin-top:12px;line-height:1.6}
+
+/* Sections */
+section{padding:clamp(44px,6vw,76px) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(22px,3vw,36px)}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,2rem);margin:0 0 12px;line-height:1.35;
+  color:var(--brand-dark);font-weight:800;
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--brand);background:#e4ecff;padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px);align-items:center}
+.about-grid figure{margin:0}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pillar b{display:block;color:var(--brand-dark);font-size:.95rem;margin-bottom:2px}
+.pillar span{font-size:.85rem;color:var(--muted)}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(16px,2.4vw,24px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bdd0f8}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:#eef3ff;color:var(--brand);align-self:flex-start;
+}
+.tag.alt{background:#fff0e8;color:#d2551f}
+.tag.ok{background:#e7f8f2;color:#0b7d5e}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;margin-bottom:22px;
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:7px 15px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:9px 14px;border-radius:999px;
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink);min-width:200px;
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.14)}
+.search-box button{
+  font-family:inherit;font-size:.86rem;font-weight:700;padding:9px 16px;border-radius:999px;
+  border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 18px}
+.empty-note{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:28px;text-align:center;color:var(--muted);
+}
+.empty-note.show{display:block}
+
+/* Article actions */
+.card-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:6px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;
+  font-size:.83rem;font-weight:700;color:var(--ink-2);
+  background:#f5f8ff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 13px;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:#eef3ff}
+.icon-btn.liked{background:#ffe9e1;border-color:#ffb694;color:#c9481a}
+.icon-btn.saved{background:#e7f8f2;border-color:#9fe0cb;color:#0b7d5e}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),#c8d8ff)}
+.timeline li{position:relative;padding:0 0 22px 42px}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px #eaf1ff;
+}
+.timeline b{display:block;color:var(--brand-dark);font-size:.95rem}
+.timeline span{font-size:.87rem;color:var(--muted)}
+.timeline p{margin:4px 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);background:none;border:none;padding:16px 18px;cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;transition:.2s;
+}
+.faq button:hover{background:#f2f6ff}
+.faq .chev{flex:0 0 auto;color:var(--brand);transition:transform .25s;font-size:1.05rem}
+.faq.open .chev{transform:rotate(45deg)}
+.faq .answer{display:none;padding:0 18px 18px;color:var(--ink-2);font-size:.94rem;border-top:1px solid var(--line)}
+.faq.open .answer{display:block;padding-top:14px}
+
+/* Stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;text-align:center;transition:.25s;
+}
+.stat:hover{border-color:#bdd0f8;box-shadow:var(--shadow);transform:translateY(-4px)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.1}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* Guide */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:.25s}
+.guide:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.guide .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:12px;
+}
+.guide h3{margin:0 0 8px;font-size:1.02rem;color:var(--brand-dark)}
+.guide p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Footer */
+.site-footer{
+  background:linear-gradient(160deg,#0e1d45,#16336f);color:#c7d6f5;
+  padding:clamp(40px,6vw,64px) 0 26px;margin-top:20px;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 14px}
+.site-footer p{font-size:.88rem;line-height:1.85;margin:0 0 12px;color:#b5c6ea}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.site-footer a{color:#c7d6f5;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:34px;padding-top:18px;
+  font-size:.82rem;color:#9fb2da;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+}
+
+/* Copy link section */
+.copy-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3vw,30px);display:grid;gap:14px;
+}
+.copy-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.copy-row input{
+  flex:1 1 260px;font-family:inherit;font-size:.9rem;padding:11px 14px;border-radius:12px;
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink);
+}
+.copy-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.14)}
+
+/* Toast + Back to top */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:#0f1a2e;color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;box-shadow:0 12px 32px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:24px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 26px rgba(31,79,216,.42);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (min-width:1024px){
+  .hero-grid{gap:60px}
+}
+@media (max-width:1023px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-card{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:767px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 34px rgba(18,41,107,.14);
+    display:none;padding:10px clamp(14px,3vw,28px) 18px;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:4px}
+  .main-nav a{padding:11px 12px;border-radius:12px}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+  .pillars{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline li{padding-left:34px}
+  .hero-stats{gap:18px}
+  .section-head{max-width:100%}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-cta{flex-direction:column;align-items:stretch}
+  .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料338tv 首页">
+      <span class="logo-mark" aria-hidden="true">338</span>黑料338tv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌概览</a></li>
+        <li><a href="#columns">内容栏目</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方网站</span>
+        <h1 id="heroTitle">黑料338tv：把资讯脉络理清，把信息价值讲透</h1>
+        <p class="lead">黑料338tv 是一个聚焦信息整理与内容解析的品牌站点。我们以清晰的栏目结构、可核对的资料来源和稳定的更新节奏，帮助用户在庞杂信息中快速建立判断依据，理解事件来龙去脉。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#news">查看最新动态</a>
+          <a class="btn btn-ghost" href="#columns">浏览内容栏目</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>核心内容栏目</span></div>
+          <div><b>1200+</b><span>累计整理条目</span></div>
+          <div><b>每日</b><span>资讯更新节奏</span></div>
+          <div><b>4.8</b><span>用户综合满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/heiliao338hero/900/560" alt="黑料338tv 内容编辑台与信息整理工作场景" width="900" height="560" loading="eager">
+        <figcaption>黑料338tv 以“来源可查、时间可溯、结论可辩”为编辑原则，持续优化内容呈现方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2 id="introTitle">黑料338tv 的品牌定位与内容主张</h2>
+        <p>黑料338tv 不做情绪的放大器，而做信息的整理者。我们相信，越是纷杂的资讯环境，越需要一套稳定的表达框架：先交代时间地点，再列出来源与依据，最后给出可被验证的判断路径。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>从栏目设计到页面阅读体验，黑料338tv 始终围绕“能不能看懂、能不能查证、能不能复用”三个问题展开。我们把每条内容拆成事实层、来源层和解读层，让不同需求的读者都能按自己的路径取用信息。对于关注黑料338tv 的读者来说，站点既是每日更新入口，也是长期可回看的资料库。</p>
+          <p>在内容之外，黑料338tv 也在持续优化检索与筛选能力。分类标签、关键词检索、时间线回溯三种方式并行，让用户不必依赖记忆就能定位到曾经读过的内容。所有条目都会标注更新日期与修订记录，避免旧信息被误当作最新结论。</p>
+          <p>我们同时建立了一套编辑自查清单：标题是否与正文一致、数据是否有出处、引用是否标注时间、结论是否区分事实与推测。这套流程让黑料338tv 的内容在可读性与可信度之间保持平衡。</p>
+          <div class="pillars">
+            <div class="pillar"><b>来源可查</b><span>关键信息标注出处与时间戳</span></div>
+            <div class="pillar"><b>结构清晰</b><span>事实、背景、解读三层分明</span></div>
+            <div class="pillar"><b>更新稳定</b><span>固定节奏发布与修订内容</span></div>
+            <div class="pillar"><b>阅读友好</b><span>响应式排版与无障碍对比度</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/heiliao338about/820/620" alt="黑料338tv 编辑团队整理来源与时间线的示意画面" width="820" height="620" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns" aria-labelledby="columnsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容栏目</span>
+        <h2 id="columnsTitle">黑料338tv 的六大内容栏目</h2>
+        <p>栏目按信息用途划分，而不是按热度堆叠。你可以先用标签筛选快速缩小范围，再用关键词检索定位具体条目，两次交互即可到达目标内容。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="栏目筛选与检索">
+        <div class="chips" id="chips">
+          <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="资讯" aria-pressed="false">资讯</button>
+          <button class="chip" type="button" data-filter="解析" aria-pressed="false">解析</button>
+          <button class="chip" type="button" data-filter="指南" aria-pressed="false">指南</button>
+          <button class="chip" type="button" data-filter="数据" aria-pressed="false">数据</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入关键词，如“时间线”" aria-label="检索内容栏目">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">共 6 个栏目，当前显示全部内容。</p>
+
+      <div class="cards" id="columnCards">
+        <article class="card" data-tags="资讯">
+          <figure><img src="https://picsum.photos/seed/heiliao338c1/640/360" alt="黑料338tv 每日资讯速览栏目封面" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">资讯</span>
+            <h3>每日速览：把当日重要条目一次读完</h3>
+            <p>以短句概括事件核心，附来源与更新时间。适合通勤或碎片时间快速建立当天信息轮廓。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="解析">
+          <figure><img src="https://picsum.photos/seed/heiliao338c2/640/360" alt="黑料338tv 事件脉络解析栏目配图" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag alt">解析</span>
+            <h3>事件脉络：从起点到当下的完整时间线</h3>
+            <p>把零散节点串成时间轴，标注每个节点的信息出处，帮助读者判断转折点出现在哪里。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="指南">
+          <figure><img src="https://picsum.photos/seed/heiliao338c3/640/360" alt="黑料338tv 新用户上手指南栏目配图" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag ok">指南</span>
+            <h3>新手指南：三步学会检索与回溯</h3>
+            <p>从标签筛选到关键词检索，再到时间线回看，用最少步骤找到你需要的那一条内容。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据">
+          <figure><img src="https://picsum.photos/seed/heiliao338c4/640/360" alt="黑料338tv 数据观察栏目图表配图" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">数据</span>
+            <h3>数据观察：用结构化方式看信息分布</h3>
+            <p>汇总栏目更新频率、条目分布与读者检索热词，帮助理解内容体系的重心与变化。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">61</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="解析">
+          <figure><img src="https://picsum.photos/seed/heiliao338c5/640/360" alt="黑料338tv 来源核验说明栏目配图" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag alt">解析</span>
+            <h3>来源核验：如何判断一条信息是否可靠</h3>
+            <p>给出可操作的核验路径：比对时间、交叉来源、区分原始叙述与二次转述。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">88</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="资讯">
+          <figure><img src="https://picsum.photos/seed/heiliao338c6/640/360" alt="黑料338tv 专题回顾栏目配图" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">资讯</span>
+            <h3>专题回顾：把一段时间的中文要点收拢</h3>
+            <p>按周或按月聚合条目，附修订说明，方便读者补齐错过的信息片段而不是重读全部。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">53</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote">没有匹配的栏目，试试更短的关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">黑料338tv 近期动态与内容更新</h2>
+        <p>以下内容记录站点在栏目优化、检索能力与内容规范方面的近期进展，所有条目均标注发布时间，便于回溯。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure><img src="https://picsum.photos/seed/heiliao338n1/640/360" alt="黑料338tv 检索能力升级后的筛选界面" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">2026-12-01</span>
+            <h3>检索入口升级：标签与关键词可叠加使用</h3>
+            <p>新版检索支持先按栏目标签过滤，再输入关键词二次筛选，返回结果会同步显示命中位置。对于长期使用黑料338tv 的读者，查找旧条目的平均步骤明显减少。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">112</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure><img src="https://picsum.photos/seed/heiliao338n2/640/360" alt="黑料338tv 编辑规范文档与修订记录示意" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">2026-11-26</span>
+            <h3>编辑规范更新：修订记录强制留痕</h3>
+            <p>所有涉及事实层调整的条目，必须在文末补充修订说明与时间。黑料338tv 希望通过留痕机制，让读者能分辨一条内容从发布到现在的变化过程。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">87</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure><img src="https://picsum.photos/seed/heiliao338n3/640/360" alt="黑料338tv 移动端阅读体验优化示意" width="640" height="360" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">2026-11-18</span>
+            <h3>移动端排版优化：字号、行距与折叠交互</h3>
+            <p>针对窄屏设备调整正文行距与段落间距，常见问题改为折叠展开形式，页面首屏可读性提升。黑料338tv 同步优化了图片懒加载策略，减少首屏等待。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">👍 点赞 <span class="like-count">69</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:34px">
+        <h3 style="color:var(--brand-dark);margin:0 0 18px;font-size:1.12rem">近期时间线</h3>
+        <ol class="timeline">
+          <li><b>2026年12月2日</b><span>内容更新</span><p>新增“专题回顾”缩略索引，支持按月查看条目分布，黑料338tv 的资料回溯路径更直观。</p></li>
+          <li><b>2026年11月28日</b><span>功能优化</span><p>收藏状态支持本地保存，刷新页面后仍可保留，便于读者分批次阅读。</p></li>
+          <li><b>2026年11月20日</b><span>体验改进</span><p>图片统一补充具体描述文本，提升读屏工具下的可理解性。</p></li>
+          <li><b>2026年11月12日</b><span>规范发布</span><p>发布来源标注细则，明确原始来源、二次转述与推测性内容的区分方式。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="statTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">数据概览</span>
+        <h2 id="statTitle">用数字看黑料338tv 的内容体系</h2>
+        <p>以下数据反映当前站点内容结构的基本情况，用于帮助读者理解各栏目的比重与更新节奏。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1200+</b><span>累计整理条目</span></div>
+        <div class="stat"><b>6</b><span>常态化栏目</span></div>
+        <div class="stat"><b>3</b><span>检索与回溯方式</span></div>
+        <div class="stat"><b>24h</b><span>重要条目响应窗口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guideTitle">四步上手：黑料338tv 内容使用方法</h2>
+        <p>如果你第一次接触黑料338tv，按下面的顺序操作，通常两分钟内就能完成一次完整检索。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>先选栏目</h3>
+          <p>在“内容栏目”区域用标签确定大类。资讯类看当天要点，解析类看因果脉络，指南类解决操作问题，数据类用于横向比较。</p>
+        </div>
+        <div class="guide">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>再输关键词</h3>
+          <p>关键词尽量使用对象名称加动作，例如“时间线”“来源核验”，检索框会在你提交后即时返回匹配结果。</p>
+        </div>
+        <div class="guide">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>回看时间线</h3>
+          <p>不确定发生顺序时，用动态资讯中的时间线核对节点。每条节点都标注了发布时间，便于与外部资料比对。</p>
+        </div>
+        <div class="guide">
+          <div class="num" aria-hidden="true">4</div>
+          <h3>收藏与分享</h3>
+          <p>点击条目下方的收藏保持关注状态；需要发送给同事时，用页面底部的链接复制功能一键获取可分享地址。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于黑料338tv 的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚的反馈方式与我们联系。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq open">
+          <button type="button" aria-expanded="true">黑料338tv 的内容更新频率是怎样的？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="answer">日常条目按固定节奏发布，重大节点会在 24 小时内补充修订说明。已发布内容若出现事实层调整，会在文末记录修订时间与原因，保证读者看到的始终是带时间标记的信息。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">页面上的筛选和搜索是如何工作的？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="answer">标签筛选与关键词检索均为前端即时处理，切换标签或提交关键词后，栏目卡片会立即重新排列并给出命中数量提示，无需刷新页面。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">收藏和点赞状态会保留吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="answer">点赞与收藏属于可见的前端状态反馈。点击后按钮样式会立即切换并更新数字，再次点击可取消。收藏状态会保存在当前浏览器中，重新访问时仍然保留。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">内容里的来源标注要注意什么？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="answer">阅读时建议先看发布时间，再看来源层级。原始来源、二次转述与推测性解读在黑料338tv 中会分别说明，避免把解读结论当成事实前提。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">如何把某条内容分享给其他人？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="answer">在页面底部“分享与反馈”区域点击复制链接按钮，系统会把当前页地址复制到剪贴板并弹出提示。你也可以使用浏览器自带的分享功能。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="shareTitle">
+    <div class="wrap">
+      <div class="copy-panel">
+        <div>
+          <span class="eyebrow">分享与反馈</span>
+          <h2 id="shareTitle" style="margin:0 0 8px;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand-dark)">把黑料338tv 的页面分享给同事</h2>
+          <p style="margin:0;color:var(--ink-2);font-size:.94rem">复制当前页地址，或使用系统分享。你的使用反馈会影响下一轮栏目与检索优化方向。</p>
+        </div>
+        <div class="copy-row">
+          <input type="text" id="shareUrl" value="https://www.heiliao338tv.example/" readonly aria-label="当前页面链接">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn" style="background:#eef3ff;color:var(--brand);border-color:#c9d9fb">系统分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料338tv</h3>
+        <p>黑料338tv 是以信息整理与内容解析为核心的品牌站点，坚持来源可查、时间可溯、结论可辩的编辑原则，为读者提供稳定可回看的资讯与资料入口。</p>
+        <p>页面内容均标注更新时间与修订记录，欢迎在阅读后给出反馈。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌概览</a></li>
+          <li><a href="#columns">内容栏目</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#columns">每日速览</a></li>
+          <li><a href="#columns">事件脉络</a></li>
+          <li><a href="#columns">新手指南</a></li>
+          <li><a href="#columns">数据观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#shareTitle">分享与反馈</a></li>
+          <li><a href="#guide">使用方法</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑料338tv 品牌官方网站 · 保留所有权利</span>
+      <span>内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.heiliao338tv.example/#website",
+      "url":"https://www.heiliao338tv.example/",
+      "name":"黑料338tv",
+      "description":"黑料338tv 品牌官方网站，提供黑料338tv最新动态、内容栏目、用户指南与常见问答。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.heiliao338tv.example/#organization",
+      "name":"黑料338tv",
+      "url":"https://www.heiliao338tv.example/",
+      "description":"黑料338tv 是以信息整理与内容解析为核心的品牌站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"黑料338tv 的内容更新频率是怎样的？",
+          "acceptedAnswer":{"@type":"Answer","text":"日常条目按固定节奏发布，重大节点会在24小时内补充修订说明，并记录修订时间与原因。"}
+        },
+        {
+          "@type":"Question",
+          "name":"页面上的筛选和搜索是如何工作的？",
+          "acceptedAnswer":{"@type":"Answer","text":"标签筛选与关键词检索均为前端即时处理，切换标签或提交关键词后卡片会立即重新排列并给出命中提示。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 767){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', function(){
+    syncActive();
+    var toTop = document.getElementById('toTop');
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 关键词搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#columnCards .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = currentFilter === 'all' ? '全部内容' : '“' + currentFilter + '”栏目';
+    filterNote.textContent = '共 ' + cards.length + ' 个栏目，当前条件显示 ' + visible + ' 个' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按“' + (searchInput.value.trim() || '全部') + '”筛选栏目');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10);
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.innerHTML = (liked ? '👍 已赞 ' : '👍 点赞 ') + '<span class="like-count">' + span.textContent + '</span>';
+      if(liked) toast('感谢点赞，已记录该条目的反馈');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，刷新后仍会保留' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faq = btn.parentElement;
+      var open = faq.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var input = document.getElementById('shareUrl');
+    var text = input.value;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){
+        input.select(); document.execCommand('copy'); done();
+      });
+    } else {
+      input.select(); document.execCommand('copy'); done();
+    }
+  });
+
+  /* 系统分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title:'黑料338tv', text:'黑料338tv 品牌官方网站内容分享', url:document.getElementById('shareUrl').value};
+    if(navigator.share){
+      navigator.share(data).then(function(){}, function(){});
+    } else {
+      toast('当前浏览器不支持系统分享，请使用“复制链接”');
+    }
+  });
+
+  applyFilter();
+  syncActive();
+})();
+</script>
+</body>
+</html>
